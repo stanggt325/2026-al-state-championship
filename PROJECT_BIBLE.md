@@ -1,11 +1,11 @@
 # Project Bible — 2026 USPSA Alabama State Championship Digital Matchbook
 
 ## Live Site & Repo
-- **URL:** https://alstateuspsa.com
+- **URL:** https://stanggt325.github.io/2026-al-state-championship/ (alstateuspsa.com moved to the 2027 site on 2026-11-30)
 - **GitHub:** https://github.com/stanggt325/2026-al-state-championship
 - **Hosting:** GitHub Pages, `main` branch, repo root directory
-- **Custom domain:** `CNAME` file in repo root contains `alstateuspsa.com`
-- **DNS:** Cloudflare (nameservers switched from Porkbun) — CNAME `@` and `www` → `stanggt325.github.io`, proxied
+- **Custom domain:** none (CNAME file removed 2026-11-30 when alstateuspsa.com moved to the 2027 site)
+- **DNS:** alstateuspsa.com now points to the 2027 Cloudflare Pages project; this repo is served from GitHub Pages without a custom domain
 - **SSL:** GitHub Pages auto-provisions Let's Encrypt; Cloudflare proxy sits in front
 - **Cloudflare:** Free tier — security headers ("Add security headers" + "Remove X-Powered-By" enabled), DDoS protection, caching. No Transform Rules (paid). Origin bypass is a known/accepted limitation of GitHub Pages.
 
@@ -55,7 +55,6 @@ Order is consistent across page sections, top nav, and footer links:
 ├── index.html              # Single-page app — all sections
 ├── css/styles.css          # All styles
 ├── js/script.js            # All JS (sponsors, countdown, PDF modal, squad tabs, bay map, scroll reveal)
-├── CNAME                   # alstateuspsa.com
 ├── .nojekyll               # Prevents GitHub Pages Jekyll processing
 ├── .gitignore              # Ignores .claude/
 ├── doc/
